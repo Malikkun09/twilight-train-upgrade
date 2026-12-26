@@ -1,0 +1,208 @@
+{
+  "file": "rainy_twilight_train_bridge_multicam.blend",
+  "blender": "5.3.1",
+  "engine": "CYCLES",
+  "settings": {
+    "device": "GPU",
+    "use_adaptive_sampling": true,
+    "adaptive_threshold": 0.025,
+    "samples": 192,
+    "use_denoising": true,
+    "denoiser": "OPENIMAGEDENOISE",
+    "denoising_input_passes": "RGB_ALBEDO_NORMAL",
+    "max_bounces": 8,
+    "diffuse_bounces": 3,
+    "glossy_bounces": 4,
+    "transmission_bounces": 6,
+    "volume_bounces": 1,
+    "transparent_max_bounces": 8,
+    "sample_clamp_direct": 10.0,
+    "sample_clamp_indirect": 5.0,
+    "caustics_reflective": false,
+    "caustics_refractive": false,
+    "volume_step_rate": 1.5,
+    "volume_max_steps": 128,
+    "use_light_tree": true
+  },
+  "output": [
+    2560,
+    1080
+  ],
+  "format": "MP4 H.264",
+  "camera": "CAM_Hero",
+  "frame": 1,
+  "timeline": [
+    1,
+    720
+  ],
+  "motion_blur": true,
+  "print_flip_x": true,
+  "track_survey": {
+    "rail_gauge_m": 1.435,
+    "tire_error_mm": 0.0,
+    "shoe_error_mm": 0.001,
+    "bore_min_clearance_m": 1.046,
+    "cars": 4,
+    "axles": 16,
+    "pantographs": 2,
+    "checked_frames": 720,
+    "cab_min_frame_margin": 0.1416,
+    "bore_end_m": -114.5,
+    "tail_clearance_m": 9.7,
+    "front_start_m": -23.0,
+    "front_end_m": 201.6875,
+    "speed_m_s": 7.5,
+    "checked_camera_bindings": 720,
+    "lens_clearance_sets": [
+      "CAM_Bogie",
+      "CAM_Departure",
+      "CAM_Driver",
+      "CAM_Kissa",
+      "CAM_Saloon"
+    ],
+    "bridge_detail_end_m": 182.0
+  },
+  "objects": {
+    "EMPTY": 23,
+    "CAMERA": 9,
+    "LIGHT": 127,
+    "MESH": 539,
+    "FONT": 95
+  },
+  "collections": {
+    "00_Camera_Lights": 138,
+    "01_Mountain_Tunnel": 15,
+    "02_Bridge_Tracks": 197,
+    "03_Hero_Train": 149,
+    "04_City_Skyline": 71,
+    "05_Rain_Atmosphere": 145,
+    "06_Props_Storytelling": 78
+  },
+  "unique_mesh_faces": 460411,
+  "materials": 129,
+  "packed_fonts": [
+    "Fira Sans Bold",
+    "Nimbus Sans Narrow Bold",
+    "Noto Sans CJK JP Bold"
+  ],
+  "unpacked_paths": [],
+  "disabled_modifiers": 0,
+  "invalid_links": 0,
+  "local_viewports": "SOLID",
+  "cloud_submitted": false,
+  "fps": 24,
+  "duration_seconds": 30.0,
+  "hero_frame": 177,
+  "markers": {
+    "01  Kurose / keluar terowongan": 1,
+    "02  Sudut masinis / A7": 73,
+    "03  S-402 / tiga perempat": 133,
+    "04  Gerbong 02 / lorong ke jendela": 193,
+    "05  Kedai kopi / lantai delapan": 289,
+    "06  Jalan bawah / mendongak": 385,
+    "07  Roda / percikan air": 481,
+    "08  Lampu ekor / arah pelabuhan": 541,
+    "09  Minato / naik di atas kota": 601
+  },
+  "cuts": [
+    {
+      "camera": "CAM_Hero",
+      "shot": "Kurose / keluar terowongan",
+      "frames": [
+        1,
+        72
+      ],
+      "lens_mm": 50.0,
+      "f_stop": 3.5,
+      "coach": null
+    },
+    {
+      "camera": "CAM_Driver",
+      "shot": "Sudut masinis / A7",
+      "frames": [
+        73,
+        132
+      ],
+      "lens_mm": 15.8,
+      "f_stop": 6.3,
+      "coach": 1
+    },
+    {
+      "camera": "CAM_Flyby",
+      "shot": "S-402 / tiga perempat",
+      "frames": [
+        133,
+        192
+      ],
+      "lens_mm": 50.0,
+      "f_stop": 3.5,
+      "coach": null
+    },
+    {
+      "camera": "CAM_Saloon",
+      "shot": "Gerbong 02 / lorong ke jendela",
+      "frames": [
+        193,
+        288
+      ],
+      "lens_mm": 18.0,
+      "f_stop": 4.5,
+      "coach": 2
+    },
+    {
+      "camera": "CAM_Kissa",
+      "shot": "Kedai kopi / lantai delapan",
+      "frames": [
+        289,
+        384
+      ],
+      "lens_mm": 26.0,
+      "f_stop": 4.0,
+      "coach": null
+    },
+    {
+      "camera": "CAM_Underpass",
+      "shot": "Jalan bawah / mendongak",
+      "frames": [
+        385,
+        480
+      ],
+      "lens_mm": 24.0,
+      "f_stop": 5.6,
+      "coach": null
+    },
+    {
+      "camera": "CAM_Bogie",
+      "shot": "Roda / percikan air",
+      "frames": [
+        481,
+        540
+      ],
+      "lens_mm": 23.0,
+      "f_stop": 4.0,
+      "coach": 4
+    },
+    {
+      "camera": "CAM_Departure",
+      "shot": "Lampu ekor / arah pelabuhan",
+      "frames": [
+        541,
+        600
+      ],
+      "lens_mm": 27.0,
+      "f_stop": 4.0,
+      "coach": 4
+    },
+    {
+      "camera": "CAM_Skyline",
+      "shot": "Minato / naik di atas kota",
+      "frames": [
+        601,
+        720
+      ],
+      "lens_mm": 29.0,
+      "f_stop": 7.1,
+      "coach": null
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "file": "rainy_twilight_train_bridge.blend",
+  "blender": "5.3.1",
+  "engine": "CYCLES",
+  "settings": {
+    "device": "GPU",
+    "use_adaptive_sampling": true,
+    "adaptive_threshold": 0.015,
+    "samples": 512,
+    "use_denoising": true,
+    "denoiser": "OPENIMAGEDENOISE",
+    "denoising_input_passes": "RGB_ALBEDO_NORMAL",
+    "max_bounces": 8,
+    "diffuse_bounces": 3,
+    "glossy_bounces": 4,
+    "transmission_bounces": 6,
+    "volume_bounces": 1,
+    "transparent_max_bounces": 8,
+    "sample_clamp_direct": 10.0,
+    "sample_clamp_indirect": 5.0,
+    "caustics_reflective": false,
+    "caustics_refractive": false,
+    "volume_step_rate": 1.5,
+    "volume_max_steps": 128,
+    "use_light_tree": true
+  },
+  "output": [
+    2560,
+    1080
+  ],
+  "format": "PNG RGBA 16",
+  "camera": "CAM_Hero",
+  "frame": 2,
+  "timeline": [
+    1,
+    3
+  ],
+  "motion_blur": true,
+  "print_flip_x": true,
+  "track_survey": {
+    "rail_gauge_m": 1.435,
+    "tire_error_mm": 0.0,
+    "shoe_error_mm": 0.001,
+    "bore_min_clearance_m": 1.063,
+    "cars": 4,
+    "axles": 16,
+    "pantographs": 2
+  },
+  "objects": {
+    "EMPTY": 22,
+    "CAMERA": 5,
+    "LIGHT": 99,
+    "MESH": 313,
+    "FONT": 78
+  },
+  "collections": {
+    "00_Camera_Lights": 105,
+    "01_Mountain_Tunnel": 15,
+    "02_Bridge_Tracks": 115,
+    "03_Hero_Train": 131,
+    "04_City_Skyline": 61,
+    "05_Rain_Atmosphere": 16,
+    "06_Props_Storytelling": 74
+  },
+  "unique_mesh_faces": 372963,
+  "materials": 118,
+  "packed_fonts": [
+    "Fira Sans Bold",
+    "Nimbus Sans Narrow Bold",
+    "Noto Sans CJK JP Bold"
+  ],
+  "unpacked_paths": [],
+  "disabled_modifiers": 0,
+  "invalid_links": 0,
+  "local_viewports": "SOLID",
+  "cloud_submitted": false
+}

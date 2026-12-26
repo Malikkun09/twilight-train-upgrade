@@ -1,0 +1,21 @@
+# Render output & local temp
+render_out/
+renders/
+frames/
+output/
+_tmp/
+*.part
+
+# Blender backups / autosaves
+*.blend1
+*.blend2
+*.blend@
+*.blend[0-9]
+
+# Python
+__pycache__/
+*.pyc
+
+# Large local render artifacts (kept out of GitHub; >100 MB or render-farm job dumps)
+job_*/
+proof/multicam_1080p60_CLAY.mp4
